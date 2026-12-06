@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://mardiyamumof11.co.uk/sitemap.xml
